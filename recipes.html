@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipes - Zero Waste Recipes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Our Recipes</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="recipes.html">Recipes</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="recipe">
+      <h2>🥔 Potato Peel Crisps</h2>
+      <p>Use potato peels to make crunchy snacks.</p>
+      <button onclick="toggleDetails('r1')">Show Recipe</button>
+      <div id="r1" class="details hidden">
+        <h3>Ingredients</h3>
+        <ul>
+          <li>Potato peels</li>
+          <li>Olive oil</li>
+          <li>Salt & pepper</li>
+        </ul>
+        <h3>Steps</h3>
+        <ol>
+          <li>Wash peels thoroughly.</li>
+          <li>Toss with oil, salt, and pepper.</li>
+          <li>Bake at 180°C for 15 mins until crispy.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="recipe">
+      <h2>🍞 Bread Crumb Pasta</h2>
+      <p>Turn stale bread into a tasty pasta topping.</p>
+      <button onclick="toggleDetails('r2')">Show Recipe</button>
+      <div id="r2" class="details hidden">
+        <h3>Ingredients</h3>
+        <ul>
+          <li>Stale bread</li>
+          <li>Olive oil</li>
+          <li>Garlic</li>
+        </ul>
+        <h3>Steps</h3>
+        <ol>
+          <li>Toast bread until golden.</li>
+          <li>Blend into crumbs.</li>
+          <li>Fry with garlic and oil, sprinkle on pasta.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="recipe">
+      <h2>🥕 Carrot Top Pesto</h2>
+      <p>Don’t toss the greens—make a fresh pesto.</p>
+      <button onclick="toggleDetails('r3')">Show Recipe</button>
+      <div id="r3" class="details hidden">
+        <h3>Ingredients</h3>
+        <ul>
+          <li>Carrot tops</li>
+          <li>Olive oil</li>
+          <li>Garlic</li>
+          <li>Nuts (optional)</li>
+        </ul>
+        <h3>Steps</h3>
+        <ol>
+          <li>Blend carrot tops, oil, garlic, and nuts.</li>
+          <li>Season with salt and pepper.</li>
+          <li>Serve with pasta or bread.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Zero Waste Recipes. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
